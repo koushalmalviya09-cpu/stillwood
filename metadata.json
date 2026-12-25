@@ -1,0 +1,6 @@
+{
+  "name": "Stiltwood",
+  "description": "A handcrafted indie stilt-walking ragdoll physics game with tactile touch controls, challenging woodland terrain, procedural acoustic audio, and Android APK packaging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

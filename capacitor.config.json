@@ -1,0 +1,14 @@
+{
+  "appId": "com.stiltwood.game",
+  "appName": "Stiltwood",
+  "webDir": "dist",
+  "backgroundColor": "#1E352F",
+  "android": {
+    "backgroundColor": "#1E352F",
+    "allowMixedContent": false,
+    "webContentsDebuggingEnabled": false
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}

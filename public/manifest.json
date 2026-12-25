@@ -1,0 +1,33 @@
+{
+  "id": "/",
+  "name": "Stiltwood",
+  "short_name": "Stiltwood",
+  "description": "Handcrafted ragdoll stilt-walking physics across challenging woodland terrain.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#1E352F",
+  "theme_color": "#1E352F",
+  "categories": ["games", "arcade"],
+  "icons": [
+    {
+      "src": "/icons/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
