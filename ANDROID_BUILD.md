@@ -16,9 +16,9 @@ Stiltwood is configured for both instant **Android PWA fullscreen installation**
 Requires Node.js 20+, Java 21, and Android Studio.
 
 ```bash
-npm install
+npm install --legacy-peer-deps
 npm run build
-npm install --no-save @capacitor/core@7 @capacitor/cli@7 @capacitor/android@7
+npm install --no-save --legacy-peer-deps @capacitor/core@7 @capacitor/cli@7 @capacitor/android@7
 npx cap add android
 node scripts/setup-android.mjs
 npx cap sync android
